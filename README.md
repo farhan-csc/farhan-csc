@@ -1,4 +1,9 @@
-<!-- HEADER BANNER -->
+<!-- TOP ANIMATED WAVE -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:414868&height=120&section=header" width="100%" alt="Top Wave" />
+</div>
+
+<!-- HEADER BANNER PIXEL ART -->
 <div align="center">
   <img src="./banner.png" width="100%" alt="HI, I'M FARHAN! Building code, web apps & AI" />
 </div>
@@ -69,7 +74,7 @@
 ### 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=farhan-csc&theme=tokyo-night&bg_color=1a1b27&color=7aa2f7&line=7dcfff&point=bb9af7&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/7aa2f7/farhan-csc" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
@@ -90,3 +95,8 @@
     <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
+
+<!-- BOTTOM ANIMATED WAVE -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:414868,50:292e42,100:1a1b27&height=100&section=footer" width="100%" alt="Bottom Wave" />
+</div>
