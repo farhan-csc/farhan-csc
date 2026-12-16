@@ -1,16 +1,89 @@
-## Hi there 👋
+<!-- HEADER BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:414868&height=200&section=header&text=HI,%20I'M%20FARHAN!&fontSize=42&fontColor=7aa2f7&fontAlignY=38&desc=Building%20things%20with%20code,%20web,%20and%20AI&descAlignY=58&descSize=16&descColor=a9b1d6" width="100%" alt="Header Banner" />
+</div>
 
-<!--
-**farhan-csc/farhan-csc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- TYPING SUBTITLE -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7DCFFF&center=true&vCenter=true&width=650&lines=Informatics+Engineering+Student;Aspiring+AI+Engineer+%26+Software+Engineer;Web+%26+App+Developer+%7C+Open+for+Freelance" alt="Typing SVG" />
+  </a>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✨ About Me
+
+* 🎓 **Informatics Engineering Student** focusing on **AI Engineering** and **Software Engineering**
+* 💻 Currently learning and building **Web Applications**, **Mobile/Desktop Apps**, and **Artificial Intelligence** projects
+* 🛠️ Enjoy working in a Linux environment (**CachyOS**) and exploring modern full-stack architectures
+* 🤝 **Open for Freelance** projects and collaborative software development
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages**
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-1a1b27?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-1a1b27?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge&logo=databricks&logoColor=FF3621" alt="SQL" />
+</p>
+
+**Frameworks & Libraries**
+<p align="left">
+  <img src="https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
+
+**Databases**
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-1a1b27?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-1a1b27?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Supabase-1a1b27?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+</p>
+
+**Tools & OS**
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux_CachyOS-1a1b27?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="CachyOS" />
+  <img src="https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/VS_Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/ClickUp-1a1b27?style=for-the-badge&logo=clickup&logoColor=7B68EE" alt="ClickUp" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=farhan-csc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=7dcfff&text_color=a9b1d6" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhan-csc&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
+</div>
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/username-kamu" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:emailkamu@example.com">
+    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://portofolio-kamu.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7DCFFF" alt="Portfolio" />
+  </a>
+  <a href="https://instagram.com/username-kamu" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
+</p>
+
+<!-- FOOTER WAVE -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:414868,50:292e42,100:1a1b27&height=100&section=footer" width="100%" alt="Footer Banner" />
+</div>
