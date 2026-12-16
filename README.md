@@ -82,7 +82,7 @@
 ### 📫 Connect with Me
 
 <p align="left">
-  <a href="www.linkedin.com/in/muhammad-farhan-1a37ab38b" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammad-farhan-1a37ab38b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjhTMzcuNSA2LjcgNi41IDYuN3ptMTIuNSAxMC4zaC0zdi00LjdjMC0xLjEtLjQtMS45LTEuNS0xLjktLjggMC0xLjMuNi0xLjUgMS4xLS4xLjItLjEuNS0uMS44djQuN2gtM3YtOWgyLjh2MS4yYy40LS42IDEuMS0xLjQgMi43LTEuNCAyIDAgMy41IDEuMyAzLjUgNC4xdjUuMXoiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
   <a href="mailto:farhanlsmblh@gmail.com">
@@ -91,7 +91,7 @@
   <a href="https://portofolio-kamu.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7DCFFF" alt="Portfolio" />
   </a>
-  <a href="[https://instagram.com/username-kamu](https://www.instagram.com/farhan_csc?gwpx=eHA3d2RnNXNybjVq&utm_source=qr)" target="_blank">
+  <a href="https://www.instagram.com/farhan_csc?gwpx=eHA3d2RnNXNybjVq&utm_source=qr" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
