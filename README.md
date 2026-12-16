@@ -91,7 +91,7 @@
   <a href="https://portofolio-kamu.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7DCFFF" alt="Portfolio" />
   </a>
-  <a href="https://www.instagram.com/farhan_csc?gwpx=eHA3d2RnNXNybjVq&utm_source=qr" target="_blank">
+  <a href="https://www.instagram.com/farhan_csc" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
