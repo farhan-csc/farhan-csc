@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:292e42,100:414868&height=200&section=header&text=HI,%20I'M%20FARHAN!&fontSize=42&fontColor=7aa2f7&fontAlignY=38&desc=Building%20things%20with%20code,%20web,%20and%20AI&descAlignY=58&descSize=16&descColor=a9b1d6" width="100%" alt="Header Banner" />
+  <img src="./banner.png" width="100%" alt="HI, I'M FARHAN! Building code, web apps & AI" />
 </div>
 
 <!-- TYPING SUBTITLE -->
@@ -66,11 +66,19 @@
 
 ---
 
+### 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=farhan-csc&theme=tokyo-night&bg_color=1a1b27&color=7aa2f7&line=7dcfff&point=bb9af7&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+</div>
+
+---
+
 ### 📫 Connect with Me
 
 <p align="left">
   <a href="https://linkedin.com/in/username-kamu" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjhTMzcuNSA2LjcgNi41IDYuN3ptMTIuNSAxMC4zaC0zdi00LjdjMC0xLjEtLjQtMS45LTEuNS0xLjktLjggMC0xLjMuNi0xLjUgMS4xLS4xLjItLjEuNS0uMS44djQuN2gtM3YtOWgyLjh2MS4yYy40LS42IDEuMS0xLjQgMi43LTEuNCAyIDAgMy41IDEuMyAzLjUgNC4xdjUuMXoiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
   <a href="mailto:emailkamu@example.com">
     <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
@@ -82,8 +90,3 @@
     <img src="https://img.shields.io/badge/Instagram-1a1b27?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
-
-<!-- FOOTER WAVE -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:414868,50:292e42,100:1a1b27&height=100&section=footer" width="100%" alt="Footer Banner" />
-</div>
