@@ -21,7 +21,7 @@
 
 * 🎓 **Informatics Engineering Student** focusing on **AI Engineering** and **Software Engineering**
 * 💻 Currently learning and building **Web Applications**, **Mobile/Desktop Apps**, and **Artificial Intelligence** projects
-* 🛠️ Enjoy working in a Linux environment (**CachyOS**) and exploring modern full-stack architectures
+* 🛠️ Enjoy working in a Linux environment (**CachyOS**), (**Windows**) and exploring modern full-stack architectures
 * 🤝 **Open for Freelance** projects and collaborative software development
 
 ---
