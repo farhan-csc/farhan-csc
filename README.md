@@ -88,7 +88,7 @@
   <a href="mailto:farhanlsmblh@gmail.com">
     <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="https://portofolio-kamu.com" target="_blank">
+  <a href="https://muhammad-farhan-csc.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7DCFFF" alt="Portfolio" />
   </a>
   <a href="https://www.instagram.com/farhan_csc" target="_blank">
