@@ -58,7 +58,7 @@
   <img src="https://img.shields.io/badge/Linux_CachyOS-1a1b27?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="CachyOS" />
   <img src="https://img.shields.io/badge/Windows-1a1b27?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNzhENiI+PHBhdGggZD0iTTAgMy40NDlMOS43NSAyLjF2OS40NTFIMHptMTAuOTQ5LTEuNjAzTDI0IDB2MTEuNDI4SDEwLjk0OXpNMCAxMi42aDkuNzV2OS40NTFMMCAyMC42OTh6bTEwLjk0OSAwSDI0VjI0bC0xMi45LTEuODAxWiIvPjwvc3ZnPg==" alt="Windows" />
   <img src="https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VS_Code-1a1b27?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwN0FDQyI+PHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzAzLjI5bC05LjMyIDguNS00LjA1OC0zLjA3OWE0Ljk4NyA0Ljk4NyAwIDAgMC0uOTkxLS4xMDFsLTEuMjMuOTEyYTEgMSAwIDAgMC0uMDUgMS40OWwzLjk1NyAzLjYwOC0zLjk1NyAzLjYwOGExIDEgMCAwIDAgLjA1IDEuNDlsMS4yMy45MTJhMSAxIDAgMCAwIC45OTEuMTAxbDQuMDU4LTMuMDc5IDkuMzIgOC41YTEuNDk0IDEuNDk0IDAgMCAwIDEuNzAzLjI5bDQuOTQtMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjk0YTEuNSAxLjUgMCAwIDAtLjg1LTEuMzUzek0xOCAxNi41bC01LjUzLTQuNUwxOCA3LjV2OXoiLz48L3N2Zz4=" alt="VS Code" />
   <img src="https://img.shields.io/badge/ClickUp-1a1b27?style=for-the-badge&logo=clickup&logoColor=7B68EE" alt="ClickUp" />
 </p>
 
