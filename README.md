@@ -42,6 +42,7 @@
   <img src="https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
   <img src="https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
   <img src="https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://shields.io" alt="Next.js" />
 </p>
 
 **Databases**
@@ -55,6 +56,7 @@
 **Tools & OS**
 <p align="left">
   <img src="https://img.shields.io/badge/Linux_CachyOS-1a1b27?style=for-the-badge&logo=archlinux&logoColor=1793D1" alt="CachyOS" />
+  <img src="https://shields.io" alt="Windows" />
   <img src="https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/VS_Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
   <img src="https://img.shields.io/badge/ClickUp-1a1b27?style=for-the-badge&logo=clickup&logoColor=7B68EE" alt="ClickUp" />
